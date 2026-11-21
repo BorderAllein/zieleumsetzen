@@ -6,6 +6,10 @@ const C = (s, t) => ({ p: 'CoGether Wissen', t, u: 'https://cogether.de/wissen/'
 const F = (s, t, from) => ({ p: 'Selbstfokus', t, u: 'https://selbstfokus.de/artikel/' + s + '/', from });
 const A = (path, t) => ({ p: 'ADHS Begleitung', t, u: 'https://adhsbegleitung.de' + path });
 const NET = {
+  'adhs-ziele-umsetzen-wenn-dann-plaene': [A('/thema/alltag/', 'ADHS im Alltag: Struktur und Routinen'), A('/artikel/zeitblindheit-adhs/', 'Zeitblindheit bei ADHS verstehen'), C('adhs-im-alltag-organisieren-struktur-zeitblindheit-und-reizueberflutung', 'ADHS im Alltag organisieren: Struktur, Zeitblindheit, Reizüberflutung'), { p: 'Podcast Gedankenkotze', t: 'Der ADHS-Podcast mit Angie: alle Folgen zum Thema', u: 'https://gedankenkotze.de/adhs-podcast/' }],
+  'traumasensibel-ziele-umsetzen-tempo-sicherheit': [C('was-dir-passiert-ist-war-nicht-deine-entscheidung-was-heute-daraus-wird-darf-wieder-deine-werden', 'Was Dir passiert ist, war nicht Deine Entscheidung: was heute daraus wird, darf wieder Deine werden'), C('coaching-oder-therapie-unterschied-und-grenzen', 'Coaching oder Therapie: Unterschied und Grenzen'), O('selbstmitgefuehl-und-psychische-belastung', 'Selbstmitgefühl und psychische Belastung')],
+  'coaching-und-zielerreichung-meta-analyse': [C('wie-finde-ich-den-richtigen-coach-worauf-du-achten-kannst', 'Wie finde ich den richtigen Coach? Worauf Du achten kannst'), C('coaching-oder-therapie-unterschied-und-grenzen', 'Coaching oder Therapie: Unterschied und Grenzen'), O('was-wirkt-im-coaching-meta-analysen', 'Was wirkt im Coaching? Meta-Analysen')],
+  'wunschdenken-bremst-positive-zukunftsbilder': [C('du-brauchst-nicht-mehr-motivation-du-brauchst-mehr-selbstfuehrung', 'Du brauchst nicht mehr Motivation, sondern mehr Selbstführung'), O('wenn-dann-plaene-von-der-absicht-zur-handlung', 'Wenn-dann-Pläne: von der Absicht zur Handlung'), F('selbstwirksamkeit-staerken', 'Selbstwirksamkeit stärken: was die Forschung sagt')],
   'abrufuebungen-lernen-testeffekt': [O('abrufuebungen-was-die-meta-analyse-zum-testeffekt-zeigt', 'Abrufübungen: was die Meta-Analyse zum Testeffekt zeigt'), O('verteiltes-lernen-abstaende-zwischen-uebungen', 'Verteiltes Lernen: Abstände zwischen Übungen'), C('coaching-ausbildung-auswaehlen-kriterien', 'Coaching-Ausbildung auswählen: Kriterien')],
   'verteiltes-lernen-abstaende-planen': [O('verteiltes-lernen-abstaende-zwischen-uebungen', 'Verteiltes Lernen: Abstände zwischen Übungen'), O('lerntransfer-was-89-studien-ueber-den-weg-in-den-alltag-zeigen', 'Lerntransfer: was 89 Studien über den Weg in den Alltag zeigen'), C('gewohnheiten-aendern-warum-21-tage-nicht-reichen-und-was-wirklich-hilft', 'Gewohnheiten ändern: warum 21 Tage nicht reichen')],
   'lerntechniken-pruefen-was-wirklich-hilft': [O('abrufuebungen-was-die-meta-analyse-zum-testeffekt-zeigt', 'Abrufübungen: was die Meta-Analyse zum Testeffekt zeigt'), O('lerntransfer-was-89-studien-ueber-den-weg-in-den-alltag-zeigen', 'Lerntransfer: was 89 Studien über den Weg in den Alltag zeigen'), C('coaching-ausbildung-auswaehlen-kriterien', 'Coaching-Ausbildung auswählen: Kriterien')],
@@ -49,7 +53,6 @@ const NET = {
   ],
   'passende-ziele-finden-selbstkonkordanz': [
     O('selbstkonkordante-ziele-warum-passende-ziele-wohlbefinden-staerken', 'Selbstkonkordante Ziele: warum passende Ziele das Wohlbefinden stärken'),
-    F('selbstbestimmung-autonomie-kompetenz-verbundenheit', 'Selbstbestimmung: Autonomie, Kompetenz, Verbundenheit', '2026-11-21'),
     C('orientierungslos-sinnkrise-lebenskrise-was-dahintersteckt-und-wie-du-wieder-richtung-findest', 'Orientierungslos: Sinnkrise und wie Du wieder Richtung findest')
   ],
   'wenn-dann-plan-schreiben-anleitung': [
@@ -67,9 +70,7 @@ const NET = {
     C('adhs-im-alltag-organisieren-struktur-zeitblindheit-und-reizueberflutung', 'ADHS im Alltag organisieren: Struktur, Zeitblindheit, Reizüberflutung'),
     A('/artikel/zeitblindheit-adhs/', 'Zeitblindheit bei ADHS verstehen')
   ],
-  'aufschieben-anfangen-leichter-machen': [
-    F('prokrastination-warum-wir-aufschieben', 'Prokrastination: warum wir aufschieben', '2026-11-14'),
-    O('prokrastination-was-691-korrelationen-zeigen', 'Prokrastination: was 691 Korrelationen zeigen'),
+  'aufschieben-anfangen-leichter-machen': [O('prokrastination-was-691-korrelationen-zeigen', 'Prokrastination: was 691 Korrelationen zeigen'),
     C('adhs-im-alltag-organisieren-struktur-zeitblindheit-und-reizueberflutung', 'ADHS im Alltag organisieren: Struktur, Zeitblindheit, Reizüberflutung')
   ],
   'versuchungen-umgebung-statt-willenskraft': [
@@ -78,8 +79,7 @@ const NET = {
   ],
   'verpasster-tag-neustart-rueckschlag': [
     C('selbstmitgefuehl-lernen-warum-weniger-selbstkritik-dich-nicht-schwaecher-sondern-handlungsfaehiger-machen-kann', 'Selbstmitgefühl lernen: weniger Selbstkritik, mehr Handlungsfähigkeit'),
-    O('selbstmitgefuehl-und-psychische-belastung', 'Selbstmitgefühl und psychische Belastung'),
-    F('selbstakzeptanz-und-wohlbefinden', 'Selbstakzeptanz und Wohlbefinden', '2026-11-19')
+    O('selbstmitgefuehl-und-psychische-belastung', 'Selbstmitgefühl und psychische Belastung')
   ],
   'durchhalten-grit-was-belegt-ist': [
     F('wachstums-mindset-was-belegt-ist', 'Wachstums-Mindset: was belegt ist'),
