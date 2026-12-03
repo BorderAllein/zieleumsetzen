@@ -1,6 +1,6 @@
 # Ziele umsetzen
 
-> Ziele umsetzen ist ein redaktionell unabhängiges Lesemagazin darüber, wie man Ziele wirklich umsetzt: Ziele setzen, Planen und Dranbleiben, Fokus, Rückschläge und Umsetzung im Beruf. Mit Quellen. Herausgeber: BA Entertainment. Themen: Ziele setzen, Planen und Dranbleiben, Fokus und Zeit, Motivation und Rückschläge, Umsetzung im Beruf. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 21. November 2026.
+> Ziele umsetzen ist ein redaktionell unabhängiges Lesemagazin darüber, wie man Ziele wirklich umsetzt: Ziele setzen, Planen und Dranbleiben, Fokus, Rückschläge und Umsetzung im Beruf. Mit Quellen. Herausgeber: BA Entertainment. Themen: Ziele setzen, Planen und Dranbleiben, Fokus und Zeit, Motivation und Rückschläge, Umsetzung im Beruf. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 3. Dezember 2026.
 
 ## Themen
 
@@ -9,9 +9,18 @@
 - [Fokus und Zeit](https://zieleumsetzen.de/thema/fokus-zeit/): Fokus und Zeit: Prokrastination, Ablenkung und Versuchungen verstehen und Umgebung gestalten. Mit Studien und Quellen.
 - [Motivation und Rückschläge](https://zieleumsetzen.de/thema/motivation-rueckschlaege/): Motivation und Rückschläge: Neustart, Durchhalten und Selbstmitgefühl beim Scheitern. Was die Forschung zeigt, mit Quellen.
 - [Umsetzung im Beruf und mit anderen](https://zieleumsetzen.de/thema/beruf-mit-anderen/): Umsetzung im Beruf und mit anderen: Verbindlichkeit, Rechenschaft und Teamziele. Studien und Quellen.
+- [Lernen und Weiterbildung](https://zieleumsetzen.de/thema/lernen-weiterbildung/): Lernen und Weiterbildung: Abrufübungen, verteiltes Lernen und Lerntechniken. Was die Forschung zeigt, mit Studien und Quellen.
+- [Gesundheit und Bewegung](https://zieleumsetzen.de/thema/gesundheit-bewegung/): Gesundheit und Bewegung: Absicht-Verhalten-Lücke, Neujahrsvorsätze und Bewegung als Gewohnheit. Studien und Quellen, keine Heilversprechen.
+- [Geld und Finanzen](https://zieleumsetzen.de/thema/geld-finanzen/): Geld und Finanzen: Sparen, Zukunfts-Ich und Finanzwissen. Was die Verhaltensforschung zeigt, mit Quellen. Keine Finanzberatung.
+- [Arbeit und Karriere](https://zieleumsetzen.de/thema/arbeit-karriere/): Arbeit und Karriere: Zeitmanagement, Aufgabenwechsel und Arbeitsgestaltung. Was Meta-Analysen zeigen, mit Quellen.
 
 ## Artikel
 
+- [Verteilt lernen: Warum Pausen zwischen den Lernphasen helfen](https://zieleumsetzen.de/artikel/verteiltes-lernen-abstaende-planen/): Lernen in Portionen mit Abstand behält länger als Pauken am Stück. Was die große Auswertung zu 317 Experimenten zeigt und wie Du Lernabstände plant.
+- [Wirkt Zeitmanagement wirklich? Was eine Meta-Analyse zu Leistung und Wohlbefinden zeigt](https://zieleumsetzen.de/artikel/zeitmanagement-wirkt-meta-analyse/): Zeitmanagement ist beliebt, aber bringt es etwas? Eine Meta-Analyse zeigt moderate Zusammenhänge mit Leistung und Wohlbefinden und weniger Belastung. Was das für Deinen Arbeitsalltag heißt.
+- [Sparen ohne Willenskraft: Was „Save More Tomorrow“ zeigt](https://zieleumsetzen.de/artikel/sparen-automatisch-save-more-tomorrow/): Wer sich vorab verpflichtet, künftige Gehaltserhöhungen teilweise zu sparen, spart langfristig deutlich mehr. Was die Studie zu Save More Tomorrow zeigt und was Du daraus für Deine Finanzziele mitnehmen kannst. Keine Finanzberatung.
+- [Mehr Bewegung vornehmen und trotzdem nicht machen: Die Lücke zwischen Absicht und Tun](https://zieleumsetzen.de/artikel/bewegung-absicht-und-tun-luecke/): Viele wollen sich mehr bewegen und tun es dann nicht. Was eine Meta-Analyse zur Absicht-Verhalten-Lücke bei Bewegung zeigt und wie Du sie im Alltag verkleinerst. Information, keine ärztliche Beratung.
+- [Besser lernen mit Abrufübungen: Warum Selbsttests mehr bringen als Wiederlesen](https://zieleumsetzen.de/artikel/abrufuebungen-lernen-testeffekt/): Wer sich selbst abfragt, behält langfristig mehr als wer nur erneut liest. Was das klassische Experiment zum Testeffekt zeigt und wie Du Abrufübungen für Weiterbildung und Prüfungen nutzt.
 - [Feedback einholen und nutzen: Warum es Dein Ziel voranbringen kann und wann nicht](https://zieleumsetzen.de/artikel/feedback-einholen-und-nutzen/): Feedback gehört zu den stärksten Einflüssen auf Lernen, kann aber auch schaden. Was die Forschung zu Art und Zeitpunkt zeigt und wie Du um hilfreiche Rückmeldung bittest.
 - [Ziele loslassen und neu ausrichten: Wann Aufgeben klug sein kann](https://zieleumsetzen.de/artikel/ziele-loslassen-und-neu-ausrichten/): Manche Ziele lassen sich nicht erreichen. Was Studien zu Loslassen und Neuausrichtung zeigen, wie Du prüfst, ob ein Ziel noch passt, und warum ein Neuanfang kein Scheitern ist.
 - [Pausen machen, ohne den Faden zu verlieren: Was kurze Pausen bringen](https://zieleumsetzen.de/artikel/pausen-machen-ohne-den-faden-zu-verlieren/): Was eine Meta-Analyse zu Mikropausen zeigt: mehr Energie und weniger Müdigkeit, bei Leistung aber nur kleine Effekte. Und wie Du Pausen so planst, dass Du danach wieder einsteigst.
