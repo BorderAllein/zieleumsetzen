@@ -107,6 +107,8 @@ const crumbs = items => ({ '@context': 'https://schema.org', '@type': 'Breadcrum
 const crumbHtml = items => `<nav class="crumbs" aria-label="Brotkrumen">${items.map(([n, u], i) => i < items.length - 1 ? `<a href="${u}">${esc(n)}</a>` : `<span>${esc(n)}</span>`).join(' / ')}</nav>`;
 const cardHtml = a => `<article class="card" data-p="${a.pillar}"><p class="kicker"><a href="/thema/${a.pillar}/">${pil(a.pillar).name}</a></p><h3><a href="/artikel/${a.slug}/">${esc(a.title)}</a></h3><p>${esc(a.description)}</p><p class="meta">${AUTHORS[a.author].name} · ${wc(a)} Min. Lesezeit · ${dfmt(a.publishedAt)}</p></article>`;
 const orgLd = { '@type': 'Organization', '@id': SITE + '/#org', name: 'BA Entertainment', url: SITE + '/', address: { '@type': 'PostalAddress', streetAddress: 'Alleestraße 15', postalCode: '42781', addressLocality: 'Haan', addressCountry: 'DE' }, email: 'info@cogether.de' };
+// Funnel: Links auf cogether.de (Wissen, Coaching) erhalten UTM-Parameter
+const utm = (u, slug) => /^https:\/\/(www\.)?cogether\.de\//.test(u) ? u + (u.includes('?') ? '&' : '?') + 'utm_source=zieleumsetzen&utm_medium=artikel&utm_campaign=' + slug : u;
 const netBlock = a => {
   const ok = x => !x.from || TODAY >= x.from;
   let l = (NET[a.slug] || FALLBACK[a.pillar] || []).filter(ok);
@@ -114,7 +116,7 @@ const netBlock = a => {
   if (!l.some(x => x.u.startsWith('https://cogether.de/wissen/'))) l = [(FALLBACK[a.pillar] || []).find(x => x.u.startsWith('https://cogether.de/wissen/')), ...l].filter(Boolean);
   l = l.slice(0, 4);
   if (!l.length) return '';
-  return `<section class="netz"><h2>Im Netzwerk weiterlesen</h2><p>Passende Beiträge von unseren anderen Seiten:</p><ul>${l.map(x => `<li><a href="${x.u}" rel="noopener">${esc(x.t)}</a><small>${esc(x.p)}</small></li>`).join('')}</ul></section>`;
+  return `<section class="netz"><h2>Im Netzwerk weiterlesen</h2><p>Passende Beiträge von unseren anderen Seiten:</p><ul>${l.map(x => `<li><a href="${utm(x.u, a.slug)}" rel="noopener">${esc(x.t)}</a><small>${esc(x.p)}</small></li>`).join('')}</ul></section>`;
 };
 
 // ---------- Artikel ----------
