@@ -25,7 +25,8 @@ const NETWORK = [
   { name: 'Selbstfokus', url: 'https://selbstfokus.de/', role: 'Lesemagazin zu Selbstführung, Selbstwert, Gefühlen und Persönlichkeit.' },
   { name: 'Guidance Observatory', url: 'https://guidanceobservatory.com/', role: 'Unabhängiges Fach- und Forschungsportal zur Infrastruktur professioneller Begleitung: Analysen, Marktdaten und offene Datensätze.' },
   { name: 'Podcast Border Allein', url: 'https://borderallein.de/podcast/', role: 'Svens Podcast über Borderline, alte Muster, Beziehungen und Selbstführung.' },
-  { name: 'Podcast Gedankenkotze', url: 'https://gedankenkotze.de/', role: 'Angies Podcast über ADHS, Hochsensibilität, Overthinking und Erschöpfung.' }
+  { name: 'Podcast Gedankenkotze', url: 'https://gedankenkotze.de/', role: 'Angies Podcast über ADHS, Hochsensibilität, Overthinking und Erschöpfung.' },
+  { name: 'Sind hier alle verrückt?', url: 'https://sindhieralleverrueckt.de/', role: 'Svens Podcast über Gesellschaft, Politik, Beziehungen und die Frage, wer bestimmt, was normal ist.' }
 ];
 const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@cogether'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
 module.exports = { PILLARS, AUTHORS, NETWORK, SOCIAL };
