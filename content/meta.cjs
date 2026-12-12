@@ -28,5 +28,5 @@ const NETWORK = [
   { name: 'Podcast Gedankenkotze', url: 'https://gedankenkotze.de/', role: 'Angies Podcast über ADHS, Hochsensibilität, Overthinking und Erschöpfung.' },
   { name: 'Sind hier alle verrückt?', url: 'https://sindhieralleverrueckt.de/', role: 'Svens Podcast über Gesellschaft, Politik, Beziehungen und die Frage, wer bestimmt, was normal ist.' }
 ];
-const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@cogether'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
+const SOCIAL = [['Instagram', 'https://www.instagram.com/cogether_official'], ['TikTok', 'https://www.tiktok.com/@borderallein_official'], ['YouTube', 'https://www.youtube.com/@sindhieralleverr%C3%BCckt'], ['LinkedIn', 'https://de.linkedin.com/in/cogether']];
 module.exports = { PILLARS, AUTHORS, NETWORK, SOCIAL };
