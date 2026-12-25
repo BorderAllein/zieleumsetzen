@@ -1,6 +1,6 @@
 # Ziele umsetzen
 
-> Ziele umsetzen ist ein redaktionell unabhängiges Lesemagazin darüber, wie man Ziele wirklich umsetzt: Ziele setzen, Planen und Dranbleiben, Fokus, Rückschläge und Umsetzung im Beruf. Mit Quellen. Herausgeber: BA Entertainment. Themen: Ziele setzen, Planen und Dranbleiben, Fokus und Zeit, Motivation und Rückschläge, Umsetzung im Beruf. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 23. Dezember 2026.
+> Ziele umsetzen ist ein redaktionell unabhängiges Lesemagazin darüber, wie man Ziele wirklich umsetzt: Ziele setzen, Planen und Dranbleiben, Fokus, Rückschläge und Umsetzung im Beruf. Mit Quellen. Herausgeber: BA Entertainment. Themen: Ziele setzen, Planen und Dranbleiben, Fokus und Zeit, Motivation und Rückschläge, Umsetzung im Beruf. Keine Diagnosen, keine Heilversprechen. Herausgeber: BA Entertainment, Alleestraße 15, 42781 Haan. Kontakt: info@cogether.de. Stand: 25. Dezember 2026.
 
 ## Themen
 
@@ -16,6 +16,7 @@
 
 ## Artikel
 
+- [Wirkt Coaching bei der Zielerreichung? Was eine Meta-Analyse zeigt](https://zieleumsetzen.de/artikel/coaching-und-zielerreichung-meta-analyse/): Eine Meta-Analyse zu Coaching im Arbeitskontext fand positive Effekte auf Leistung, Wohlbefinden, Bewältigung, Arbeitseinstellungen und zielgerichtete Selbststeuerung. Was das bedeutet und woran Du gute Begleitung erkennst.
 - [Traumasensibel Ziele umsetzen: Tempo, Sicherheit und Wahlfreiheit](https://zieleumsetzen.de/artikel/traumasensibel-ziele-umsetzen-tempo-sicherheit/): Nach belastenden Erfahrungen kann Druck beim Umsetzen mehr schaden als nützen. Wie die Grundsätze traumainformierter Ansätze (Sicherheit, Transparenz, Zusammenarbeit, Selbstbestimmung) Dir helfen, Ziele in Deinem Tempo anzugehen. Keine Therapie.
 - [ADHS und Ziele umsetzen: Warum Wenn-dann-Pläne besonders interessant sind](https://zieleumsetzen.de/artikel/adhs-ziele-umsetzen-wenn-dann-plaene/): ADHS geht oft mit Problemen der Handlungssteuerung einher. Was eine Studie zu Wenn-dann-Plänen bei Kindern mit ADHS zeigt, wo ihre Grenzen liegen und wie Du Pläne im Alltag nutzt. Information, keine Behandlung.
 - [Motivierende Arbeit: Was Aufgaben und Arbeitsumfeld ausmachen](https://zieleumsetzen.de/artikel/arbeitsgestaltung-motivierende-aufgaben/): Was macht Arbeit zufriedenstellend? Eine Meta-Analyse mit 259 Studien und 219.625 Personen zeigt, wie stark Aufgabenmerkmale, soziale Merkmale und Arbeitsbedingungen Zufriedenheit, Leistung und Stress erklären.
